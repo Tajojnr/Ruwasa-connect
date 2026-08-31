@@ -1,0 +1,35 @@
+# Project TODO
+
+- [x] Review the supplied RUWASA CONNECT proposal and align the demo narrative to its priorities.
+- [x] Define an elegant responsive visual system with accessible water-service operations styling.
+- [x] Build an interactive operations dashboard with service performance, priority issues, active cases, and coverage metrics.
+- [x] Build the resident issue-reporting flow with issue category, location, description, confirmation, and visible tracking reference.
+- [x] Build case-management workflows with priority and status controls, report details, and a resolution timeline.
+- [x] Build a community updates experience for maintenance notices, alerts, and water-supply announcements.
+- [x] Build a location-aware service overview with map markers, service areas, and operational filtering.
+- [x] Add meaningful interaction states and cohesive demo data across the experience.
+- [x] Add automated tests for the demo workflow utilities and run the test suite.
+- [x] Verify desktop and mobile presentation quality, resolve issues, and save a client-demo checkpoint.
+- [x] Add a navigation role switcher for Resident, Field Team, and Manager demonstration views.
+- [x] Localise demo cases, community notices, service metrics, and map coverage to selected pilot LGAs.
+- [x] Add CSV export for case triage and resolution reporting from the operations dashboard.
+- [x] Add tests and validate the updated role, pilot-scenario, and export interactions.
+- [x] Align the fallback coverage-map labels with the Jere, Konduga, and Mafa pilot scenario.
+- [x] Apply a distinctive water-service design language using flow paths, coverage contours, and water-system status signals.
+- [x] Expand resident reporting with request type, facility context, GPS/evidence readiness, and confidential-feedback options.
+- [x] Add dedicated school and health-facility request journeys aligned to the proposal.
+- [x] Add a field-team workboard for assignments, field notes, GPS confirmation, and evidence capture.
+- [x] Add a pilot facility registry with facility health, type, service history, and maintenance context.
+- [x] Expand operational analytics with pilot-LGA comparisons and field-readiness indicators.
+- [x] Add notification-centre and information-hub demo experiences for announcements, service alerts, and hygiene content.
+- [x] Add automated tests and validate desktop and mobile presentation quality for the upgraded pilot experience.
+- [x] Add testable facility-request validation and notification read-state workflow helpers.
+- [x] Add tested facility-request record creation for the submitted specialised workflow.
+- [x] Add field-note and GPS-confirmation state helpers for upgraded workflow validation.
+- [x] Register the expanded pilot workspace routes so new navigation destinations render correctly.
+- [x] Add a simulated resident photo upload with a local preview and remove/reset control.
+- [x] Add search and operational filters to the pilot facility registry.
+- [x] Add interactive analytics hover details and accessible presentation tooltips.
+- [x] Add automated validation and responsive visual QA for the new interactive enhancements.
+- [x] Add testable photo-preview and analytics-tooltip interaction state helpers.
+- [x] Resolve the resident photo-preview type guard so valid local image selections compile correctly.
